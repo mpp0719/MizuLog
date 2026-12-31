@@ -1,12 +1,12 @@
 package com.mad_assignment.mizulog
 
 import android.os.Bundle
+import android.view.View
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import java.text.DecimalFormat
 
-/** Screen 4: shows the user's details, the water intake and the hydration tips. */
 class ResultActivity : AppCompatActivity() {
 
     // Declare Views
@@ -39,6 +39,12 @@ class ResultActivity : AppCompatActivity() {
         btnLogout = findViewById(R.id.btnLogout)
 
         showResult()
+
+        findViewById<View>(R.id.ivDropCheck).popIn()
+        findViewById<View>(R.id.cardSummary).fadeUp()
+        findViewById<View>(R.id.cardResult).fadeUp(120)
+        findViewById<View>(R.id.cardTip).fadeUp(240)
+        findViewById<View>(R.id.ivGlass).growUp(300)
 
         btnBack.setOnClickListener {
             finish()

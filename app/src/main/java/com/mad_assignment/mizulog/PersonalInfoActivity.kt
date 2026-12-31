@@ -2,11 +2,11 @@ package com.mad_assignment.mizulog
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.View
 import android.widget.Button
 import android.widget.EditText
 import androidx.appcompat.app.AppCompatActivity
 
-/** Screen 2: asks for the name and age. */
 class PersonalInfoActivity : AppCompatActivity() {
 
     // Declare Views
@@ -23,6 +23,9 @@ class PersonalInfoActivity : AppCompatActivity() {
         etName = findViewById(R.id.etName)
         etAge = findViewById(R.id.etAge)
         btnStart = findViewById(R.id.btnStart)
+
+        findViewById<View>(R.id.content).fadeUp()
+        findViewById<View>(R.id.ivBottle).bob()
 
         btnStart.setOnClickListener {
             checkAndContinue()

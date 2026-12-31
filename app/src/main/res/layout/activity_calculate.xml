@@ -33,6 +33,7 @@
         android:layout_weight="1">
 
         <LinearLayout
+            android:id="@+id/content"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:gravity="center_horizontal"
@@ -40,6 +41,7 @@
             android:padding="24dp">
 
             <ImageView
+                android:id="@+id/ivDrop"
                 style="@style/ScreenIcon"
                 android:contentDescription="@null"
                 android:src="@drawable/ic_drop"
