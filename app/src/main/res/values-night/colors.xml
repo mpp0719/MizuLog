@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Catppuccin Mocha: used in dark mode. The names match values/colors.xml. -->
+    <color name="ctp_mauve">#CBA6F7</color>
+    <color name="ctp_blue">#89B4FA</color>
+    <color name="ctp_sapphire">#74C7EC</color>
+    <color name="ctp_sky">#89DCEB</color>
+    <color name="ctp_teal">#94E2D5</color>
+    <color name="ctp_green">#A6E3A1</color>
+    <color name="ctp_yellow">#F9E2AF</color>
+    <color name="ctp_red">#F38BA8</color>
+    <color name="ctp_text">#CDD6F4</color>
+    <color name="ctp_subtext1">#BAC2DE</color>
+    <color name="ctp_overlay2">#9399B2</color>
+    <color name="ctp_surface1">#45475A</color>
+    <color name="ctp_surface0">#313244</color>
+    <color name="ctp_base">#1E1E2E</color>
+    <color name="ctp_mantle">#181825</color>
+
+    <!-- Soft tints: the colours above mixed into Base -->
+    <color name="mauve_container">#36314A</color>
+    <color name="blue_container">#2F364F</color>
+    <color name="wave_back">#2E3B4A</color>
+    <color name="wave_middle">#364D63</color>
+    <color name="wave_front">#3E4B6B</color>
+
+    <!-- Light spot on the water drop, light in both modes -->
+    <color name="shine">#CDD6F4</color>
+
+    <!-- Top app bar: Mantle with Mauve text -->
+    <color name="app_bar">#181825</color>
+    <color name="on_app_bar">#CBA6F7</color>
+
+</resources>

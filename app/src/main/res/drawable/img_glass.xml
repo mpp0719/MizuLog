@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="96dp"
+    android:viewportWidth="72"
+    android:viewportHeight="96">
+
+    <!-- Glass -->
+    <path
+        android:fillColor="@color/ctp_base"
+        android:pathData="M6,6 H66 L58,84 A8,8 0 0 1 50,91 H22 A8,8 0 0 1 14,84 Z" />
+
+    <!-- Water -->
+    <path
+        android:fillColor="@color/ctp_sapphire"
+        android:pathData="M10,32 C20,26 28,26 36,32 C44,38 53,38 62,32 L57,80 A7,7 0 0 1 50,86 H22 A7,7 0 0 1 15,80 Z" />
+    <path
+        android:fillColor="@color/ctp_blue"
+        android:pathData="M11,44 C20,38 28,38 36,44 C44,50 52,50 61,44 L57,80 A7,7 0 0 1 50,86 H22 A7,7 0 0 1 15,80 Z" />
+
+    <!-- Outline -->
+    <path
+        android:pathData="M6,6 H66 L58,84 A8,8 0 0 1 50,91 H22 A8,8 0 0 1 14,84 Z"
+        android:strokeWidth="3"
+        android:strokeColor="@color/ctp_blue"
+        android:strokeLineJoin="round" />
+</vector>

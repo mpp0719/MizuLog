@@ -1,9 +1,129 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.MizuLog" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- DayNight follows the phone's light or dark setting. The colour names below
+         resolve to values/colors.xml in light mode and values-night/colors.xml in dark. -->
+    <style name="Theme.MizuLog" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Main accent: Mauve -->
+        <item name="colorPrimary">@color/ctp_mauve</item>
+        <item name="colorOnPrimary">@color/ctp_base</item>
+        <item name="colorPrimaryContainer">@color/mauve_container</item>
+        <item name="colorOnPrimaryContainer">@color/ctp_text</item>
+
+        <!-- Water accent: Blue -->
+        <item name="colorSecondary">@color/ctp_blue</item>
+        <item name="colorOnSecondary">@color/ctp_base</item>
+        <item name="colorSecondaryContainer">@color/blue_container</item>
+        <item name="colorOnSecondaryContainer">@color/ctp_text</item>
+
+        <!-- Backgrounds, text and outlines -->
+        <item name="android:colorBackground">@color/ctp_base</item>
+        <item name="colorOnBackground">@color/ctp_text</item>
+        <item name="colorSurface">@color/ctp_base</item>
+        <item name="colorOnSurface">@color/ctp_text</item>
+        <item name="colorOnSurfaceVariant">@color/ctp_subtext1</item>
+        <item name="colorSurfaceContainer">@color/ctp_mantle</item>
+        <item name="colorSurfaceContainerHigh">@color/ctp_surface0</item>
+        <item name="colorSurfaceContainerHighest">@color/ctp_surface1</item>
+        <item name="colorOutline">@color/ctp_overlay2</item>
+        <item name="colorOutlineVariant">@color/ctp_surface1</item>
+        <item name="colorError">@color/ctp_red</item>
+        <item name="colorOnError">@color/ctp_base</item>
     </style>
 
-    <style name="Theme.MizuLog" parent="Base.Theme.MizuLog" />
+    <!-- Round icon at the top of the input screens -->
+    <style name="ScreenIcon">
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:background">@drawable/bg_circle</item>
+        <item name="android:padding">16dp</item>
+    </style>
+
+    <!-- Heading and the line of text under it -->
+    <style name="ScreenTitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">?attr/textAppearanceHeadlineSmall</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ScreenSubtitle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- Text field with rounder corners than the Material default -->
+    <style name="TextField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="shapeAppearance">?attr/shapeAppearanceCornerMedium</item>
+    </style>
+
+    <!-- Buttons -->
+    <style name="MainButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <style name="SecondaryButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+    </style>
+
+    <!-- One activity level: icon on the left, radio circle on the right -->
+    <style name="ActivityOption" parent="Widget.Material3.CompoundButton.RadioButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:background">@drawable/bg_option</item>
+        <item name="android:button">@null</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="drawableEndCompat">?android:attr/listChoiceIndicatorSingle</item>
+        <item name="drawableTint">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Result screen: a row's label, its value, and a tip with a check mark -->
+    <style name="DetailLabel">
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="drawableTint">?attr/colorPrimary</item>
+    </style>
+
+    <style name="DetailValue">
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TipText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="drawableStartCompat">@drawable/ic_check</item>
+        <item name="drawableTint">@color/ctp_green</item>
+    </style>
+
 </resources>
