@@ -47,6 +47,11 @@
     <string name="level_low">Low</string>
     <string name="level_moderate">Moderate</string>
     <string name="level_high">High</string>
+    <string name="activity_additional_title">Additional for Your Activity</string>
+    <string name="additional_low">+ 0 to 300 ml per day</string>
+    <string name="additional_moderate">+ 400 to 700 ml per day</string>
+    <string name="additional_high">+ 800 to 1,500+ ml per day</string>
+    <string name="additional_note">Extra on top of the recommended intake above.</string>
     <string name="recommended_intake">Recommended Water Intake</string>
     <string name="water_ml">%1$,.0f ml</string>
     <string name="water_litres">(≈ %1$.2f litres) per day</string>
