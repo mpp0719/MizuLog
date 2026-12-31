@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Large drop -->
+    <path
+        android:fillColor="@color/ctp_blue"
+        android:pathData="M68,10 C68,10 22,64 22,102 A46,46 0 0 0 114,102 C114,64 68,10 68,10 Z" />
+
+    <!-- Lighter side and shine -->
+    <path
+        android:fillAlpha="0.55"
+        android:fillColor="@color/ctp_sapphire"
+        android:pathData="M68,10 C68,10 114,64 114,102 A46,46 0 0 1 68,148 C94,124 92,62 68,10 Z" />
+    <path
+        android:pathData="M38,104 A31,31 0 0 0 58,130"
+        android:strokeWidth="7"
+        android:strokeColor="@color/shine"
+        android:strokeLineCap="round" />
+
+    <!-- Two small drops -->
+    <path
+        android:fillColor="@color/ctp_sapphire"
+        android:pathData="M126,26 C126,26 111,45 111,57 A15,15 0 0 0 141,57 C141,45 126,26 126,26 Z" />
+    <path
+        android:fillColor="@color/ctp_sky"
+        android:pathData="M143,76 C143,76 133,89 133,97 A10,10 0 0 0 153,97 C153,89 143,76 143,76 Z" />
+</vector>

@@ -1,3 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">MizuLog</string>
+    <string name="toolbar_title">Water Intake Calculator</string>
+
+    <!-- Screen 1: Splash -->
+    <string name="splash_description">Find out how much water to drink each day from your body weight, with tips for your activity level.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Screen 2: Personal Information -->
+    <string name="personal_info_title">Personal Information</string>
+    <string name="personal_info_subtitle">Please enter your details to continue.</string>
+    <string name="name">Name</string>
+    <string name="age_hint">Age (years)</string>
+    <string name="start">START</string>
+
+    <!-- Screen 3: Input and Calculate -->
+    <string name="calculate_title">Enter Calculation Details</string>
+    <string name="calculate_subtitle">Provide your weight and activity level.</string>
+    <string name="weight_hint">Weight (kg)</string>
+    <string name="activity_level">Activity Level</string>
+    <string name="option_low"><b>Low</b>\n<small>e.g. study, office work</small></string>
+    <string name="option_moderate"><b>Moderate</b>\n<small>e.g. walking, cycling</small></string>
+    <string name="option_high"><b>High</b>\n<small>e.g. sports, training</small></string>
+    <string name="calculate">CALCULATE</string>
+    <string name="logout">LOGOUT</string>
+    <string name="back">BACK</string>
+
+    <!-- Toast messages -->
+    <string name="error_name_empty">Please enter your name</string>
+    <string name="error_age_empty">Please enter your age</string>
+    <string name="error_age_invalid">Please enter a valid age (1 to 120)</string>
+    <string name="error_weight_empty">Please enter your weight</string>
+    <string name="error_weight_invalid">Please enter a valid weight (1 to 500 kg)</string>
+    <string name="error_level_empty">Please select an activity level</string>
+
+    <!-- Screen 4: Result -->
+    <string name="result_title">Your Daily Water Intake</string>
+    <string name="age">Age</string>
+    <string name="weight">Weight</string>
+    <string name="activity">Activity</string>
+    <plurals name="age_value">
+        <item quantity="one">%d year</item>
+        <item quantity="other">%d years</item>
+    </plurals>
+    <string name="weight_value">%1$s kg</string>
+    <string name="level_low">Low</string>
+    <string name="level_moderate">Moderate</string>
+    <string name="level_high">High</string>
+    <string name="recommended_intake">Recommended Water Intake</string>
+    <string name="water_ml">%1$,.0f ml</string>
+    <string name="water_litres">(≈ %1$.2f litres) per day</string>
+
+    <!-- Hydration recommendation -->
+    <string name="recommendation_title">Hydration Recommendation</string>
+    <string name="tip_amount">Drink about %1$.1f litres of water daily.</string>
+    <string name="tip_spread">Spread your intake through the day.</string>
+    <string name="tip_low">Keep a bottle nearby while you work.</string>
+    <string name="tip_moderate">Drink more on hot days or long walks.</string>
+    <string name="tip_high">Drink extra before and after training.</string>
+    <string name="disclaimer">This is a simple estimate, not medical advice.</string>
 </resources>

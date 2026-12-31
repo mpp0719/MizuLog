@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="160dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+
+    <!-- Leaves -->
+    <path
+        android:fillColor="@color/ctp_green"
+        android:pathData="M56,152 C26,150 12,130 14,104 C40,106 56,124 56,152 Z" />
+    <path
+        android:fillColor="@color/ctp_teal"
+        android:pathData="M54,152 C40,132 42,108 58,92 C72,110 70,136 54,152 Z" />
+
+    <!-- Bottle: cap, body and water -->
+    <path
+        android:fillColor="@color/ctp_mauve"
+        android:pathData="M84,8 A4,4 0 0 1 88,4 H108 A4,4 0 0 1 112,8 V20 H84 Z" />
+    <path
+        android:fillColor="@color/ctp_base"
+        android:pathData="M86,20 H110 V30 C110,36 124,40 124,54 V142 A12,12 0 0 1 112,154 H84 A12,12 0 0 1 72,142 V54 C72,40 86,36 86,30 Z" />
+    <path
+        android:fillColor="@color/ctp_sapphire"
+        android:pathData="M76,66 C84,60 92,60 98,66 C104,72 112,72 120,66 V142 A8,8 0 0 1 112,150 H84 A8,8 0 0 1 76,142 Z" />
+    <path
+        android:pathData="M86,20 H110 V30 C110,36 124,40 124,54 V142 A12,12 0 0 1 112,154 H84 A12,12 0 0 1 72,142 V54 C72,40 86,36 86,30 Z"
+        android:strokeWidth="3"
+        android:strokeColor="@color/ctp_blue"
+        android:strokeLineJoin="round" />
+
+    <!-- Drop on the bottle -->
+    <path
+        android:fillColor="@color/ctp_base"
+        android:pathData="M98,84 C98,84 85,100 85,110 A13,13 0 0 0 111,110 C111,100 98,84 98,84 Z" />
+
+    <!-- Glass: body, water and outline -->
+    <path
+        android:fillColor="@color/ctp_base"
+        android:pathData="M136,82 H186 L180,148 A6,6 0 0 1 174,154 H148 A6,6 0 0 1 142,148 Z" />
+    <path
+        android:fillColor="@color/ctp_blue"
+        android:pathData="M140,104 C148,99 155,99 161,104 C167,109 174,109 182,104 L178,146 A4,4 0 0 1 174,150 H148 A4,4 0 0 1 144,146 Z" />
+    <path
+        android:pathData="M136,82 H186 L180,148 A6,6 0 0 1 174,154 H148 A6,6 0 0 1 142,148 Z"
+        android:strokeWidth="3"
+        android:strokeColor="@color/ctp_blue"
+        android:strokeLineJoin="round" />
+</vector>

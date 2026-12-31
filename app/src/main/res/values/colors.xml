@@ -1,5 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <!-- Catppuccin Latte: used in light mode -->
+    <color name="ctp_mauve">#8839EF</color>
+    <color name="ctp_blue">#1E66F5</color>
+    <color name="ctp_sapphire">#209FB5</color>
+    <color name="ctp_sky">#04A5E5</color>
+    <color name="ctp_teal">#179299</color>
+    <color name="ctp_green">#40A02B</color>
+    <color name="ctp_yellow">#DF8E1D</color>
+    <color name="ctp_red">#D20F39</color>
+    <color name="ctp_text">#4C4F69</color>
+    <color name="ctp_subtext1">#5C5F77</color>
+    <color name="ctp_overlay2">#7C7F93</color>
+    <color name="ctp_surface1">#BCC0CC</color>
+    <color name="ctp_surface0">#CCD0DA</color>
+    <color name="ctp_base">#EFF1F5</color>
+    <color name="ctp_mantle">#E6E9EF</color>
+
+    <!-- Soft tints: the colours above mixed into Base -->
+    <color name="mauve_container">#E5DFF4</color>
+    <color name="blue_container">#D6E0F5</color>
+    <color name="wave_back">#CAE5F2</color>
+    <color name="wave_middle">#A4D9F0</color>
+    <color name="wave_front">#ACC5F5</color>
+
+    <!-- Light spot on the water drop, light in both modes -->
+    <color name="shine">#EFF1F5</color>
+
+    <!-- Top app bar: Mauve with light text -->
+    <color name="app_bar">#8839EF</color>
+    <color name="on_app_bar">#EFF1F5</color>
+
 </resources>

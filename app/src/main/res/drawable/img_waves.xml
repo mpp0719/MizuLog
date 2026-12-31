@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+
+    <!-- Back wave -->
+    <path
+        android:fillColor="@color/wave_back"
+        android:pathData="M0,60 C50,10 110,10 180,50 C250,90 310,80 360,30 V240 H0 Z" />
+
+    <!-- Middle wave -->
+    <path
+        android:fillColor="@color/wave_middle"
+        android:pathData="M0,90 C60,130 120,120 180,90 C240,60 300,70 360,110 V240 H0 Z" />
+
+    <!-- Front wave -->
+    <path
+        android:fillColor="@color/wave_front"
+        android:pathData="M0,150 C60,110 130,120 190,150 C250,180 310,175 360,140 V240 H0 Z" />
+</vector>
