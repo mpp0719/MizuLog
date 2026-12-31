@@ -2,13 +2,13 @@ package com.mad_assignment.mizulog
 
 import android.content.Intent
 import android.os.Bundle
+import android.view.View
 import android.widget.Button
 import android.widget.EditText
 import android.widget.RadioGroup
 import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.appbar.MaterialToolbar
 
-/** Screen 3: asks for the weight and activity level, then calculates the water intake. */
 class CalculateActivity : AppCompatActivity() {
 
     // Declare Views
@@ -29,6 +29,9 @@ class CalculateActivity : AppCompatActivity() {
         rgActivity = findViewById(R.id.rgActivity)
         btnCalculate = findViewById(R.id.btnCalculate)
         btnLogout = findViewById(R.id.btnLogout)
+
+        findViewById<View>(R.id.content).fadeUp()
+        findViewById<View>(R.id.ivDrop).bob()
 
         toolbar.setNavigationOnClickListener {
             finish()

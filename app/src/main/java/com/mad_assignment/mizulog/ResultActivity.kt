@@ -1,12 +1,12 @@
 package com.mad_assignment.mizulog
 
 import android.os.Bundle
+import android.view.View
 import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import java.text.DecimalFormat
 
-/** Screen 4: shows the user's details, the water intake and the hydration tips. */
 class ResultActivity : AppCompatActivity() {
 
     // Declare Views
@@ -16,6 +16,7 @@ class ResultActivity : AppCompatActivity() {
     private lateinit var tvActivity: TextView
     private lateinit var tvWaterMl: TextView
     private lateinit var tvWaterLitres: TextView
+    private lateinit var tvActivityAdditional: TextView
     private lateinit var tvTipAmount: TextView
     private lateinit var tvTipActivity: TextView
     private lateinit var btnBack: Button
@@ -33,12 +34,20 @@ class ResultActivity : AppCompatActivity() {
         tvActivity = findViewById(R.id.tvActivity)
         tvWaterMl = findViewById(R.id.tvWaterMl)
         tvWaterLitres = findViewById(R.id.tvWaterLitres)
+        tvActivityAdditional = findViewById(R.id.tvActivityAdditional)
         tvTipAmount = findViewById(R.id.tvTipAmount)
         tvTipActivity = findViewById(R.id.tvTipActivity)
         btnBack = findViewById(R.id.btnBack)
         btnLogout = findViewById(R.id.btnLogout)
 
         showResult()
+
+        findViewById<View>(R.id.ivDropCheck).popIn()
+        findViewById<View>(R.id.cardSummary).fadeUp()
+        findViewById<View>(R.id.cardResult).fadeUp(120)
+        findViewById<View>(R.id.cardActivityAdditional).fadeUp(240)
+        findViewById<View>(R.id.cardTip).fadeUp(360)
+        findViewById<View>(R.id.ivGlass).growUp(300)
 
         btnBack.setOnClickListener {
             finish()
@@ -69,6 +78,7 @@ class ResultActivity : AppCompatActivity() {
         // 3. Show the water intake and the hydration tips
         tvWaterMl.text = getString(R.string.water_ml, waterMl)
         tvWaterLitres.text = getString(R.string.water_litres, waterLitres)
+        tvActivityAdditional.setText(level.additional)
         tvTipAmount.text = getString(R.string.tip_amount, waterLitres)
         tvTipActivity.setText(level.tip)
     }

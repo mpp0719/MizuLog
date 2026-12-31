@@ -49,6 +49,7 @@
                     android:src="@drawable/img_waves" />
 
                 <ImageView
+                    android:id="@+id/ivDropCheck"
                     android:layout_width="72dp"
                     android:layout_height="72dp"
                     android:layout_gravity="bottom|center_horizontal"
@@ -64,6 +65,7 @@
 
             <!-- What the user entered -->
             <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSummary"
                 style="@style/Widget.Material3.CardView.Filled"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -144,6 +146,7 @@
 
             <!-- The calculated water intake -->
             <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardResult"
                 style="@style/Widget.Material3.CardView.Filled"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -160,6 +163,7 @@
                     android:padding="16dp">
 
                     <ImageView
+                        android:id="@+id/ivGlass"
                         android:layout_width="66dp"
                         android:layout_height="88dp"
                         android:contentDescription="@null"
@@ -202,8 +206,53 @@
 
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Extra water for the activity level, on top of the baseline intake -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardActivityAdditional"
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="12dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/activity_additional_title"
+                        android:textAppearance="?attr/textAppearanceTitleMedium"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textStyle="bold"
+                        app:drawableStartCompat="@drawable/ic_run"
+                        app:drawableTint="?attr/colorPrimary" />
+
+                    <TextView
+                        android:id="@+id/tvActivityAdditional"
+                        style="@style/TipText"
+                        android:textAppearance="?attr/textAppearanceTitleMedium"
+                        android:textStyle="bold"
+                        tools:text="+ 400 to 700 ml per day" />
+
+                    <TextView
+                        style="@style/TipText"
+                        android:text="@string/additional_note" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
             <!-- Hydration recommendation -->
             <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardTip"
                 style="@style/Widget.Material3.CardView.Filled"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
