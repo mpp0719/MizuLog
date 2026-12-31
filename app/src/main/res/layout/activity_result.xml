@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ResultActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/app_bar"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:title="@string/toolbar_title"
+            app:titleCentered="true"
+            app:titleTextColor="@color/on_app_bar" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingBottom="8dp">
+
+            <!-- Upside-down waves behind the drop -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="88dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="72dp"
+                    android:contentDescription="@null"
+                    android:rotation="180"
+                    android:scaleType="fitXY"
+                    android:src="@drawable/img_waves" />
+
+                <ImageView
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:contentDescription="@null"
+                    android:src="@drawable/img_drop_check" />
+
+            </FrameLayout>
+
+            <TextView
+                style="@style/ScreenTitle"
+                android:layout_marginTop="4dp"
+                android:text="@string/result_title" />
+
+            <!-- What the user entered -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginBottom="10dp"
+                    android:shrinkColumns="1"
+                    android:stretchColumns="1">
+
+                    <TableRow android:gravity="center_vertical">
+
+                        <TextView
+                            style="@style/DetailLabel"
+                            android:text="@string/name"
+                            app:drawableStartCompat="@drawable/ic_person" />
+
+                        <TextView
+                            android:id="@+id/tvName"
+                            style="@style/DetailValue"
+                            tools:text="Aina" />
+
+                    </TableRow>
+
+                    <TableRow android:gravity="center_vertical">
+
+                        <TextView
+                            style="@style/DetailLabel"
+                            android:text="@string/age"
+                            app:drawableStartCompat="@drawable/ic_calendar" />
+
+                        <TextView
+                            android:id="@+id/tvAge"
+                            style="@style/DetailValue"
+                            tools:text="21 years" />
+
+                    </TableRow>
+
+                    <TableRow android:gravity="center_vertical">
+
+                        <TextView
+                            style="@style/DetailLabel"
+                            android:text="@string/weight"
+                            app:drawableStartCompat="@drawable/ic_weight" />
+
+                        <TextView
+                            android:id="@+id/tvWeight"
+                            style="@style/DetailValue"
+                            tools:text="68 kg" />
+
+                    </TableRow>
+
+                    <TableRow android:gravity="center_vertical">
+
+                        <TextView
+                            style="@style/DetailLabel"
+                            android:text="@string/activity"
+                            app:drawableStartCompat="@drawable/ic_run" />
+
+                        <TextView
+                            android:id="@+id/tvActivity"
+                            style="@style/DetailValue"
+                            tools:text="Moderate" />
+
+                    </TableRow>
+
+                </TableLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- The calculated water intake -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                app:cardBackgroundColor="?attr/colorSecondaryContainer">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:layout_width="66dp"
+                        android:layout_height="88dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/img_glass" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/recommended_intake"
+                            android:textAppearance="?attr/textAppearanceTitleSmall"
+                            android:textColor="?attr/colorOnSecondaryContainer" />
+
+                        <TextView
+                            android:id="@+id/tvWaterMl"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="?attr/textAppearanceDisplaySmall"
+                            android:textColor="?attr/colorPrimary"
+                            android:textStyle="bold"
+                            tools:text="2,380 ml" />
+
+                        <TextView
+                            android:id="@+id/tvWaterLitres"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="?attr/textAppearanceBodyLarge"
+                            android:textColor="?attr/colorOnSecondaryContainer"
+                            tools:text="(≈ 2.38 litres) per day" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Hydration recommendation -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.CardView.Filled"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                app:cardBackgroundColor="?attr/colorPrimaryContainer">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="12dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/recommendation_title"
+                        android:textAppearance="?attr/textAppearanceTitleMedium"
+                        android:textColor="?attr/colorOnSurface"
+                        android:textStyle="bold"
+                        app:drawableStartCompat="@drawable/ic_lightbulb"
+                        app:drawableTint="@color/ctp_yellow" />
+
+                    <TextView
+                        android:id="@+id/tvTipAmount"
+                        style="@style/TipText"
+                        tools:text="Drink about 2.4 litres of water daily." />
+
+                    <TextView
+                        style="@style/TipText"
+                        android:text="@string/tip_spread" />
+
+                    <TextView
+                        android:id="@+id/tvTipActivity"
+                        style="@style/TipText"
+                        tools:text="@string/tip_moderate" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/ScreenSubtitle"
+                android:layout_marginTop="8dp"
+                android:text="@string/disclaimer"
+                android:textAppearance="?attr/textAppearanceBodySmall" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Outside the scroll view, so the buttons are always visible -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBack"
+            style="@style/SecondaryButton"
+            android:layout_width="0dp"
+            android:layout_marginEnd="12dp"
+            android:layout_weight="1"
+            android:text="@string/back"
+            app:icon="@drawable/ic_arrow_back"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            style="@style/MainButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/logout"
+            app:icon="@drawable/ic_logout"
+            app:iconGravity="textStart" />
+
+    </LinearLayout>
+
+</LinearLayout>
